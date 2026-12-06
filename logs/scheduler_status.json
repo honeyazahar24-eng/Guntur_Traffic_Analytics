@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "message": "Last successful run at 2026-12-06 15:00:00 IST \u2014 5665 total records",
-  "last_run": "2026-12-06 15:00:00 IST",
-  "last_record_count": 5665,
+  "message": "Last successful run at 2026-12-06 23:47:59 IST \u2014 5685 total records",
+  "last_run": "2026-12-06 23:47:59 IST",
+  "last_record_count": 5685,
   "next_run": "Every 30 min (:00 & :30 IST)"
 }
